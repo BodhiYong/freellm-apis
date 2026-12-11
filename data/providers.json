@@ -1,5 +1,18 @@
 [
   {
+    "id": "opencsg",
+    "name": "OpenCSG",
+    "region": "china",
+    "base_url": "https://opencsg.com/aigateway/v1",
+    "signup_url": "https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?invite=v84b8CJE4j2TOlDCwRnC4Q",
+    "credit_card_required": "no",
+    "free_type": "signup_credit",
+    "credit_amount_usd": null,
+    "credit_expiry": "3 months",
+    "notes": "One-time signup/trial credits in CNY, not a permanent free tier: registration plus real-name verification grants CNY 30 token voucher and 1 month CSGLite (list CNY 39); hackathon registration (2026-12-03 to 2027-01-08) grants extra CNY 20 voucher; invite a friend CNY 20/person; vouchers valid 3 months; no card required; docs https://opencsg.com/docs/en/inferencefinetune/model_api_quickstart; users report deepseek-v4.1-flash-1017 performs notably well",
+    "last_verified": "2026-12-11"
+  },
+  {
     "id": "groq",
     "name": "Groq",
     "region": "global",
